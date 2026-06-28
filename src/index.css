@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #ff3b30;
+  --color-brand-dark: #08080a;
+  --color-brand-gray: #121216;
+  --color-brand-card: #16161c;
+  --color-brand-border: #22222a;
+}
+
+body {
+  font-family: 'Exo 2', sans-serif;
+  background-color: var(--color-brand-dark);
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Exo 2', sans-serif;
+  letter-spacing: -0.01em;
+}
+
+/* Custom background grid styling */
+.bg-grid-pattern {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Bracket connection lines */
+.bracket-connector::after {
+  content: '';
+  position: absolute;
+  border-color: #ff3b30;
+  border-style: solid;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #08080a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #22222a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #333340;
+}
+
+/* Custom logo design with Bebas Neue */
+.brand-logo-custom {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: var(--logo-size, 38px);
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0.022em;
+  display: flex;
+  align-items: center;
+  text-transform: uppercase;
+  position: relative;
+  user-select: none;
+}
+
+.brand-logo-blue {
+  color: #1565d8;
+}
+
+.brand-logo-red {
+  color: #ff4c4c;
+}
+
+.brand-logo-gear {
+  color: #1565d8;
+  font-size: 0.611em;
+  margin: 0 -0.044em;
+  transform: translateY(0.045em);
+  display: inline-block;
+  line-height: 1;
+}
+
+.brand-logo-custom::before,
+.brand-logo-custom::after {
+  content: "";
+  width: 0.2em;
+  height: 0.2em;
+  background: #f5c400;
+  transform: rotate(45deg);
+  margin: 0 0.2em;
+  border: 0.033em solid #f5c400;
+}
+
+.brand-logo-custom::after {
+  margin-left: 0.244em;
+}
+
+.brand-logo-custom::before {
+  position: absolute;
+  left: -0.5em;
+}
+
+.brand-logo-custom::after {
+  position: absolute;
+  right: -0.5em;
+}
+
+.brand-logo-custom::after {
+  box-shadow: -1.333em 0.611em 0 #3ea0ff;
+}
+
+.brand-logo-custom::before {
+  box-shadow: 1.111em -0.611em 0 #ff6666;
+}
+
